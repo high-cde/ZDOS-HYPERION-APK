@@ -20,9 +20,25 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
-        with:
-          api-level: 34
-          build-tools: 34.0.0
+
+      - name: Install Android 34 platform and build-tools
+        run: |
+          set -euo pipefail
+          SDKMANAGER=""
+          for cand in \
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
+            "$ANDROID_HOME/cmdline-tools/16.0/bin/sdkmanager" \
+            "/usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager" \
+            "/usr/local/lib/android/sdk/cmdline-tools/16.0/bin/sdkmanager"
+          do
+            if [ -x "$cand" ]; then
+              SDKMANAGER="$cand"
+              break
+            fi
+          done
+          test -n "$SDKMANAGER"
+          yes | "$SDKMANAGER" --sdk_root="$ANDROID_HOME" --licenses >/dev/null || true
+          yes | "$SDKMANAGER" --sdk_root="$ANDROID_HOME" "platforms;android-34" "build-tools;34.0.0"
 
       - name: Build signed APK
         run: bash scripts/build_apk_ci.sh
