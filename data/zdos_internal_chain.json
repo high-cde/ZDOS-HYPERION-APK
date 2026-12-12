@@ -1,0 +1,73 @@
+{
+  "chain_id": "zdos-sovereign-internal-v1",
+  "credits": {
+    "Pragone-01": 2
+  },
+  "chain": [
+    {
+      "height": 0,
+      "timestamp": 1797115821,
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "kind": "genesis",
+      "relay_node": "Pragone-01",
+      "supervisor": "K.I.R.A.",
+      "data": {
+        "model": "sovereign-proof-ledger",
+        "web3_coin_mode": false
+      },
+      "credit_delta": {},
+      "block_hash": "5457400b133382e647382e1aad1845315e8d27f04a57b710dbc1ae5abe666815"
+    },
+    {
+      "height": 1,
+      "timestamp": 1797115821,
+      "prev_hash": "5457400b133382e647382e1aad1845315e8d27f04a57b710dbc1ae5abe666815",
+      "kind": "nexus_batch_attestation",
+      "relay_node": "Pragone-01",
+      "supervisor": "K.I.R.A.",
+      "data": {
+        "build_id": "NEXUS-V-AUTOBUILD-07",
+        "head_height": 35,
+        "head_zlink": "9b6e21a7a3a40b8e160451763e93d93790250bf1e650926f71c500b81f618306",
+        "batch_digest_blake2b": "d7b4bcb1d9abb088afac93e714d72fc1704d6e671d760ae5b349220a27d664b6",
+        "total_ueq_micro": 13350
+      },
+      "credit_delta": {
+        "Pragone-01": 1
+      },
+      "block_hash": "e2730fe27de28c61565a478d62bcde89bd7c6c08f9aadeed24a3ecf37f36c637"
+    },
+    {
+      "height": 2,
+      "timestamp": 1797116732,
+      "prev_hash": "e2730fe27de28c61565a478d62bcde89bd7c6c08f9aadeed24a3ecf37f36c637",
+      "kind": "state_checkpoint",
+      "relay_node": "Pragone-01",
+      "supervisor": "K.I.R.A.",
+      "data": {
+        "node_id": "Pragone-01",
+        "peers": [
+          "kira:local",
+          "node:cubit-01",
+          "super_portal:v9",
+          "vps:5.189.180.13"
+        ],
+        "state_root": "ddf896c7b816a8fe6e17d017029d9918c8d41512988e98ac6899e314564a6e9c",
+        "snapshot": {
+          "build_id": "NEXUS-V-AUTOBUILD-07",
+          "head_height": 35,
+          "head_zlink": "9b6e21a7a3a40b8e160451763e93d93790250bf1e650926f71c500b81f618306",
+          "batch_digest_blake2b": "d7b4bcb1d9abb088afac93e714d72fc1704d6e671d760ae5b349220a27d664b6",
+          "total_ueq_micro": 13350,
+          "vrsc_rpc_port": 27486,
+          "ccminer_port": 4068
+        },
+        "checkpoint_ts": 1797116732
+      },
+      "credit_delta": {
+        "Pragone-01": 1
+      },
+      "block_hash": "ba4b31c74d7acb6aad5164b858ca874ca526c9fef35d51a6e0bf4c96ae1dcc8c"
+    }
+  ]
+}

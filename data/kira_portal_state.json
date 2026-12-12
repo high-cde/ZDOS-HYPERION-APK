@@ -1,0 +1,636 @@
+{
+  "schema": "zdos.kira.portal_bridge.v1",
+  "updated_at": 1797117059,
+  "workspace_dir": "/data/data/com.termux/files/home/zdos_nexus_v_autobuild_07",
+  "paths": {
+    "wallet": "/data/data/com.termux/files/home/zdos_nexus_v_autobuild_07/data/zdos_wallet.json",
+    "internal_chain": "/data/data/com.termux/files/home/zdos_nexus_v_autobuild_07/data/zdos_internal_chain.json",
+    "vrsc_currency_spec": "/data/data/com.termux/files/home/zdos_nexus_v_autobuild_07/data/zdos_vrsc_currency_spec.json",
+    "nexus_batch_export": "/data/data/com.termux/files/home/zdos_nexus_v_autobuild_07/data/nexus_batch_export.json",
+    "supported_assets": "/data/data/com.termux/files/home/zdos_nexus_v_autobuild_07/config/supported_assets.json"
+  },
+  "wallet_status": {
+    "wallet_id": "zdos-wallet-pragone-01",
+    "anchors": {
+      "relay_node": "Pragone-01",
+      "supervisor": "K.I.R.A.",
+      "verus_id": "RALDuFr6u8QzjUvrv1UzNPSXTVTKThaoTg",
+      "verus_rpc_url": "http://127.0.0.1:27486",
+      "solana_anchor": "xzSOL"
+    },
+    "zdom_catalog": {
+      "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+      "assets_count": 24,
+      "assets": [
+        {
+          "symbol": "$DSN",
+          "name": "DSN Ecosystem Asset",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "tradable": true
+        },
+        {
+          "symbol": "$OV",
+          "name": "OV Ecosystem Asset",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "tradable": true
+        },
+        {
+          "symbol": "BRIDGE.vETH",
+          "name": "BRIDGE.vETH",
+          "network": "Verus",
+          "kind": "verus_pbaas_vdxf",
+          "tradable": true
+        },
+        {
+          "symbol": "CPU",
+          "name": "CPU",
+          "network": "PoW-Bridge",
+          "kind": "pow_lane",
+          "tradable": true
+        },
+        {
+          "symbol": "DAI.vETH",
+          "name": "DAI.vETH",
+          "network": "Verus",
+          "kind": "verus_pbaas_vdxf",
+          "tradable": true
+        },
+        {
+          "symbol": "DGB",
+          "name": "DigiByte",
+          "network": "DigiByte",
+          "kind": "pow_lane",
+          "tradable": true
+        },
+        {
+          "symbol": "GPU",
+          "name": "GPU",
+          "network": "PoW-Bridge",
+          "kind": "pow_lane",
+          "tradable": true
+        },
+        {
+          "symbol": "HNT",
+          "name": "HNT",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "tradable": true
+        },
+        {
+          "symbol": "IO",
+          "name": "IO",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "tradable": true
+        },
+        {
+          "symbol": "JUP",
+          "name": "JUP",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "tradable": true
+        },
+        {
+          "symbol": "L$D",
+          "name": "Dom-Coin",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "tradable": true
+        },
+        {
+          "symbol": "MKR.vETH",
+          "name": "MKR.vETH",
+          "network": "Verus",
+          "kind": "verus_pbaas_vdxf",
+          "tradable": true
+        },
+        {
+          "symbol": "PYUSD",
+          "name": "PYUSD",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "tradable": true
+        },
+        {
+          "symbol": "RAY",
+          "name": "RAY",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "tradable": true
+        },
+        {
+          "symbol": "RENDER",
+          "name": "RENDER",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "tradable": true
+        },
+        {
+          "symbol": "SOL",
+          "name": "SOL",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "tradable": true
+        },
+        {
+          "symbol": "uEQ",
+          "name": "Micro-Equihash Internal Accounting Unit",
+          "network": "ZDOS-NEXUS-INTERNAL",
+          "kind": "internal_accounting",
+          "tradable": false
+        },
+        {
+          "symbol": "USDC",
+          "name": "USDC",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "tradable": true
+        },
+        {
+          "symbol": "USDT",
+          "name": "USDT",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "tradable": true
+        },
+        {
+          "symbol": "vETH",
+          "name": "vETH",
+          "network": "Verus",
+          "kind": "verus_pbaas_vdxf",
+          "tradable": true
+        },
+        {
+          "symbol": "VRSC",
+          "name": "VerusCoin",
+          "network": "Verus",
+          "kind": "native_chain",
+          "tradable": true
+        },
+        {
+          "symbol": "XMR",
+          "name": "Monero",
+          "network": "Monero",
+          "kind": "pow_lane",
+          "tradable": true
+        },
+        {
+          "symbol": "xzSOL",
+          "name": "xzSOL Sovereign Anchor",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "tradable": true
+        },
+        {
+          "symbol": "ZDOSVRSC",
+          "name": "ZDOS ZLang Proof-Backed Verus Asset",
+          "network": "VRSC-PBAAS-VDXF",
+          "kind": "zlang_currency",
+          "tradable": false
+        }
+      ]
+    },
+    "internal_accounting": {
+      "chain_valid": true,
+      "chain_height": 2,
+      "chain_credits": {
+        "Pragone-01": 2
+      },
+      "nexus_batch_height": 35,
+      "nexus_batch_digest": "d7b4bcb1d9abb088afac93e714d72fc1704d6e671d760ae5b349220a27d664b6",
+      "total_ueq_micro": 13350,
+      "sentinel_balances_ueq": {
+        "TSL-SENTINEL-2D5FC8701774": 1350,
+        "TSL-SENTINEL-3D0B5DCF5404": 12000
+      }
+    },
+    "zdosvrsc_spec": {
+      "present": true,
+      "zlang_spec_sha256": "32da1ba820f472461675342f4dc4363a4a50fcf76e683a8a4610de9566ff4e64",
+      "spec_readiness": {
+        "all_checks_passed": true,
+        "checks": {
+          "internal_chain_ok": true,
+          "zlink_proof_ok": true,
+          "min_ueq_met": true,
+          "min_zlink_height_met": true
+        },
+        "observed": {
+          "total_ueq_micro": 13350,
+          "head_height": 35
+        },
+        "thresholds": {
+          "min_ueq_micro": 10000,
+          "min_zlink_height": 35
+        }
+      },
+      "broadcast_ready": false
+    },
+    "zdosvrsc_local_balances": {
+      "RALDuFr6u8QzjUvrv1UzNPSXTVTKThaoTg": 0,
+      "Pragone-01": 0
+    },
+    "asset_wallets": {
+      "$DSN": [
+        {
+          "symbol": "$DSN",
+          "name": "DSN Ecosystem Asset",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "label": "$dsn-pragone-01",
+          "address": "zdos_sdsn_5756ba8e5b2351f28775",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "$OV": [
+        {
+          "symbol": "$OV",
+          "name": "OV Ecosystem Asset",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "label": "$ov-pragone-01",
+          "address": "zdos_sov_5b903d63535fa7655683",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "BRIDGE.vETH": [
+        {
+          "symbol": "BRIDGE.vETH",
+          "name": "BRIDGE.vETH",
+          "network": "Verus",
+          "kind": "verus_pbaas_vdxf",
+          "label": "bridge.veth-pragone-01",
+          "address": "zdos_bridge.veth_d46388721e12b861cff1",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "CPU": [
+        {
+          "symbol": "CPU",
+          "name": "CPU",
+          "network": "PoW-Bridge",
+          "kind": "pow_lane",
+          "label": "cpu-pragone-01",
+          "address": "zdos_cpu_006534bd3d3a5c078fa1",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "DAI.vETH": [
+        {
+          "symbol": "DAI.vETH",
+          "name": "DAI.vETH",
+          "network": "Verus",
+          "kind": "verus_pbaas_vdxf",
+          "label": "dai.veth-pragone-01",
+          "address": "zdos_dai.veth_48957c7f2b56fef5ac2b",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "DGB": [
+        {
+          "symbol": "DGB",
+          "name": "DigiByte",
+          "network": "DigiByte",
+          "kind": "pow_lane",
+          "label": "dgb-pragone-01",
+          "address": "zdos_dgb_cfe11031026d578c3175",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "GPU": [
+        {
+          "symbol": "GPU",
+          "name": "GPU",
+          "network": "PoW-Bridge",
+          "kind": "pow_lane",
+          "label": "gpu-pragone-01",
+          "address": "zdos_gpu_44ebb3351478a48214eb",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "HNT": [
+        {
+          "symbol": "HNT",
+          "name": "HNT",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "label": "hnt-pragone-01",
+          "address": "zdos_hnt_71491f9f45673f5e698d",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "IO": [
+        {
+          "symbol": "IO",
+          "name": "IO",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "label": "io-pragone-01",
+          "address": "zdos_io_6838bfcd3c18a52aeab9",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "JUP": [
+        {
+          "symbol": "JUP",
+          "name": "JUP",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "label": "jup-pragone-01",
+          "address": "zdos_jup_ad7bd524b2351be0a1fc",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "L$D": [
+        {
+          "symbol": "L$D",
+          "name": "Dom-Coin",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "label": "l$d-pragone-01",
+          "address": "zdos_lsd_a798b49b38ace6456417",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "MKR.vETH": [
+        {
+          "symbol": "MKR.vETH",
+          "name": "MKR.vETH",
+          "network": "Verus",
+          "kind": "verus_pbaas_vdxf",
+          "label": "mkr.veth-pragone-01",
+          "address": "zdos_mkr.veth_dd280c6cd12aacbd506b",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "PYUSD": [
+        {
+          "symbol": "PYUSD",
+          "name": "PYUSD",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "label": "pyusd-pragone-01",
+          "address": "zdos_pyusd_7b92d8df3ac1d592ca8f",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "RAY": [
+        {
+          "symbol": "RAY",
+          "name": "RAY",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "label": "ray-pragone-01",
+          "address": "zdos_ray_29344b223532caac6e18",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "RENDER": [
+        {
+          "symbol": "RENDER",
+          "name": "RENDER",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "label": "render-pragone-01",
+          "address": "zdos_render_e9c603049e18add85808",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "SOL": [
+        {
+          "symbol": "SOL",
+          "name": "SOL",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "label": "sol-pragone-01",
+          "address": "zdos_sol_5fc99ae55c8d6e956c1b",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "uEQ": [
+        {
+          "symbol": "uEQ",
+          "name": "Micro-Equihash Internal Accounting Unit",
+          "network": "ZDOS-NEXUS-INTERNAL",
+          "kind": "internal_accounting",
+          "label": "ueq-pragone-01",
+          "address": "zdos_ueq_0820c9c62b865eb2fbeb",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "USDC": [
+        {
+          "symbol": "USDC",
+          "name": "USDC",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "label": "usdc-pragone-01",
+          "address": "zdos_usdc_ce03ebfdee31bf7fca14",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "USDT": [
+        {
+          "symbol": "USDT",
+          "name": "USDT",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "label": "usdt-pragone-01",
+          "address": "zdos_usdt_0d1c99203fe5bde505b7",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "vETH": [
+        {
+          "symbol": "vETH",
+          "name": "vETH",
+          "network": "Verus",
+          "kind": "verus_pbaas_vdxf",
+          "label": "veth-pragone-01",
+          "address": "zdos_veth_2777473804a1546dd6ec",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "VRSC": [
+        {
+          "symbol": "VRSC",
+          "name": "VerusCoin",
+          "network": "Verus",
+          "kind": "native_chain",
+          "label": "vrsc-pragone-01",
+          "address": "zdos_vrsc_07aa73b20f633f10b13f",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "XMR": [
+        {
+          "symbol": "XMR",
+          "name": "Monero",
+          "network": "Monero",
+          "kind": "pow_lane",
+          "label": "xmr-pragone-01",
+          "address": "zdos_xmr_b9da25fe96c2f872294a",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "xzSOL": [
+        {
+          "symbol": "xzSOL",
+          "name": "xzSOL Sovereign Anchor",
+          "network": "Solana",
+          "kind": "spl_token2022",
+          "label": "xzsol-pragone-01",
+          "address": "zdos_xzsol_b0a286cde927ea022a76",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ],
+      "ZDOSVRSC": [
+        {
+          "symbol": "ZDOSVRSC",
+          "name": "ZDOS ZLang Proof-Backed Verus Asset",
+          "network": "VRSC-PBAAS-VDXF",
+          "kind": "zlang_currency",
+          "label": "zdosvrsc-pragone-01",
+          "address": "zdos_zdosvrsc_454937c4df47d938e2c7",
+          "balance": 0.0,
+          "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+          "created_at": 1797117059
+        }
+      ]
+    },
+    "transfers_count": 0
+  },
+  "internal_chain": {
+    "verify": {
+      "valid": true,
+      "height": 2,
+      "head_hash": "ba4b31c74d7acb6aad5164b858ca874ca526c9fef35d51a6e0bf4c96ae1dcc8c",
+      "blocks_count": 3
+    },
+    "credits": {
+      "Pragone-01": 2
+    },
+    "blocks_count": 3,
+    "latest_checkpoint": {
+      "height": 2,
+      "timestamp": 1797116732,
+      "prev_hash": "e2730fe27de28c61565a478d62bcde89bd7c6c08f9aadeed24a3ecf37f36c637",
+      "kind": "state_checkpoint",
+      "relay_node": "Pragone-01",
+      "supervisor": "K.I.R.A.",
+      "data": {
+        "node_id": "Pragone-01",
+        "peers": [
+          "kira:local",
+          "node:cubit-01",
+          "super_portal:v9",
+          "vps:5.189.180.13"
+        ],
+        "state_root": "ddf896c7b816a8fe6e17d017029d9918c8d41512988e98ac6899e314564a6e9c",
+        "snapshot": {
+          "build_id": "NEXUS-V-AUTOBUILD-07",
+          "head_height": 35,
+          "head_zlink": "9b6e21a7a3a40b8e160451763e93d93790250bf1e650926f71c500b81f618306",
+          "batch_digest_blake2b": "d7b4bcb1d9abb088afac93e714d72fc1704d6e671d760ae5b349220a27d664b6",
+          "total_ueq_micro": 13350,
+          "vrsc_rpc_port": 27486,
+          "ccminer_port": 4068
+        },
+        "checkpoint_ts": 1797116732
+      },
+      "credit_delta": {
+        "Pragone-01": 1
+      },
+      "block_hash": "ba4b31c74d7acb6aad5164b858ca874ca526c9fef35d51a6e0bf4c96ae1dcc8c"
+    }
+  },
+  "nexus_batch": {
+    "build_id": "NEXUS-V-AUTOBUILD-07",
+    "head_height": 35,
+    "batch_digest_blake2b": "d7b4bcb1d9abb088afac93e714d72fc1704d6e671d760ae5b349220a27d664b6",
+    "total_ueq_micro": 13350
+  },
+  "zdosvrsc_spec": {
+    "zlang_spec_sha256": "32da1ba820f472461675342f4dc4363a4a50fcf76e683a8a4610de9566ff4e64",
+    "spec_readiness": {
+      "all_checks_passed": true,
+      "checks": {
+        "internal_chain_ok": true,
+        "zlink_proof_ok": true,
+        "min_ueq_met": true,
+        "min_zlink_height_met": true
+      },
+      "observed": {
+        "total_ueq_micro": 13350,
+        "head_height": 35
+      },
+      "thresholds": {
+        "min_ueq_micro": 10000,
+        "min_zlink_height": 35
+      }
+    },
+    "broadcast_ready": false
+  },
+  "supported_assets_summary": {
+    "solana_count": 13,
+    "verus_assets": [
+      "VRSC",
+      "vETH",
+      "DAI.vETH",
+      "MKR.vETH",
+      "BRIDGE.vETH"
+    ],
+    "pow_lanes": [
+      "CPU",
+      "GPU"
+    ]
+  }
+}

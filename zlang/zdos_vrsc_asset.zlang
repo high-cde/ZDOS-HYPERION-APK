@@ -1,0 +1,34 @@
+# Specifica ZLang by ZDOS per asset ancorato a Verus (VRSC)
+ASSET ZDOSVRSC {
+  parent_chain: "VRSC"
+  chain_id: "i5w5MuNik5NtLcYmNzcvaoixooEebB6MGV"
+  controller_id: "RALDuFr6u8QzjUvrv1UzNPSXTVTKThaoTg"
+  relay_node: "Pragone-01"
+  supervisor: "K.I.R.A."
+
+  # Modalita' non speculativa: prevale la prova verificabile rispetto al trading
+  mode: "proof_and_state_backed"
+  internal_accounting_unit: "uEQ"
+  asic_enabled: false
+  lanes_allowed: ["CPU", "GPU"]
+
+  # Parametri base per definizione valuta Verus (da rivedere prima del broadcast)
+  verus_currency {
+    name: "ZDOSVRSC"
+    options: 32
+    proofprotocol: 1
+    preallocations: {
+      "RALDuFr6u8QzjUvrv1UzNPSXTVTKThaoTg": 0
+    }
+  }
+
+  # Vincoli e attestazioni ZDOS collegati alla catena interna
+  attestation {
+    vdxf_namespace: "vrsc::zdos.hyperion.proof"
+    min_ueq_micro: 10000
+    min_zlink_height: 35
+    require_zlink_valid: true
+    require_internal_chain_valid: true
+    checkpoint_required: true
+  }
+}

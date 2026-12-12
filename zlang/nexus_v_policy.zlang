@@ -1,0 +1,13 @@
+@node Pragone-01
+@supervisor K.I.R.A.
+@allow_lanes [CPU, GPU]
+@block_lanes [ASIC]
+@anchor_treasury xzSOL
+@identity zdos-hyperion@
+@namespace vrsc::zdos.hyperion.proof
+
+rule enforce_sovereignty(share) {
+    assert share.lane in @allow_lanes;
+    assert sha256(share.hf_artifact) == manifest.sha256;
+    emit zlink_commit(blake2b(share));
+}

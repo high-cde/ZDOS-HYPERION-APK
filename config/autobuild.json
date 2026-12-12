@@ -1,0 +1,53 @@
+{
+  "build_id": "NEXUS-V-AUTOBUILD-07",
+  "project": "ZDOS-HYPERION // NEXUS-V",
+  "mode": "termux-standalone",
+  "vps_required": false,
+  "asic_enabled": false,
+  "active_lanes": [
+    "CPU",
+    "GPU"
+  ],
+  "local_server": {
+    "host": "127.0.0.1",
+    "port": 8787
+  },
+  "privacy": {
+    "zero_ip": true,
+    "zero_vin": true,
+    "sentinel_prefix": "TSL-SENTINEL-"
+  },
+  "ueq": {
+    "algo": "equihash-48-3",
+    "indices_required": 8,
+    "target_min": 1024,
+    "target_max": 16777216,
+    "target_time_sec": 8
+  },
+  "huggingface": {
+    "repo": "AsapKali/velvet-grok2",
+    "repo_type": "model",
+    "manifest_schema": "zdos.hf.manifest.v1",
+    "api_base": "https://huggingface.co"
+  },
+  "chains": {
+    "solana": {
+      "rpc_url": "https://api.mainnet-beta.solana.com",
+      "memo_max_bytes": 500,
+      "treasury_anchor": "xzSOL",
+      "jupiter_ultra_order_url": "https://api.jup.ag/ultra/v1/order",
+      "raydium_api_base": "https://api-v3.raydium.io"
+    },
+    "verus": {
+      "verus_id": "RALDuFr6u8QzjUvrv1UzNPSXTVTKThaoTg",
+      "rpc_url": "http://127.0.0.1:27486",
+      "vdxf_namespace": "vrsc::zdos.hyperion.proof"
+    },
+    "digibyte": {
+      "rpc_url": "http://127.0.0.1:14022",
+      "default_algo": "skein"
+    }
+  },
+  "relay_node": "Pragone-01",
+  "supervisor": "K.I.R.A."
+}

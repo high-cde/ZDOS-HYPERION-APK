@@ -1,0 +1,29 @@
+{
+  "schema": "zdos.assets.registry.v1",
+  "build_id": "NEXUS-V-AUTOBUILD-07",
+  "policy": {
+    "asic_enabled": false,
+    "custodial_bridge_required": false,
+    "internal_unit": "uEQ",
+    "post_web3_mode": "proof_and_state_ledger"
+  },
+  "solana_spl_token2022": {
+    "role": "dex_and_zbasket_settlement",
+    "treasury_anchor": "xzSOL",
+    "native_ecosystem": ["xzSOL", "L$D", "$DSN", "$OV"],
+    "liquidity_and_anchor": ["SOL", "USDC", "USDT", "PYUSD"],
+    "depin_and_infra": ["JUP", "RAY", "RENDER", "HNT", "IO"]
+  },
+  "verus_pbaas_vdxf": {
+    "role": "verusid_signing_and_vdxf_attestation",
+    "rpc_endpoint": "http://127.0.0.1:27486",
+    "vdxf_namespace": "vrsc::zdos.hyperion.proof",
+    "assets": ["VRSC", "vETH", "DAI.vETH", "MKR.vETH", "BRIDGE.vETH"]
+  },
+  "pow_lanes_bridge": {
+    "role": "zdom_hybrid_and_ueq_accounting",
+    "active_lanes": ["CPU", "GPU"],
+    "cpu_assets": ["VRSC", "XMR", "DGB"],
+    "gpu_assets": ["ERG", "RVN"]
+  }
+}

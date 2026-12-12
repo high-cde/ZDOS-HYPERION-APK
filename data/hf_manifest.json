@@ -1,0 +1,9 @@
+{
+  "schema": "zdos.hf.manifest.v1",
+  "hf_repo": "AsapKali/velvet-grok2",
+  "file": "nexus_v_policy.zlang",
+  "size_bytes": 339,
+  "sha256": "304b109eb7eb69407d12cd925b9fa99e9f2ebb2a52b60b6daf7690c3f234136f",
+  "relay": "Pragone-01",
+  "created_at": 1797111454
+}

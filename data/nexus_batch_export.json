@@ -1,0 +1,40 @@
+{
+  "schema": "zdos.nexus.settlement.batch.v1",
+  "build_id": "NEXUS-V-AUTOBUILD-07",
+  "active_lanes": [
+    "CPU",
+    "GPU"
+  ],
+  "asic_enabled": false,
+  "relay_node": "Pragone-01",
+  "supervisor": "K.I.R.A.",
+  "proofs_count": 35,
+  "head_height": 35,
+  "head_zlink": "9b6e21a7a3a40b8e160451763e93d93790250bf1e650926f71c500b81f618306",
+  "total_ueq_micro": 13350,
+  "balances_ueq": {
+    "TSL-SENTINEL-2D5FC8701774": 1350,
+    "TSL-SENTINEL-3D0B5DCF5404": 12000
+  },
+  "batch_digest_blake2b": "d7b4bcb1d9abb088afac93e714d72fc1704d6e671d760ae5b349220a27d664b6",
+  "verus_settlement": {
+    "verus_id": "RALDuFr6u8QzjUvrv1UzNPSXTVTKThaoTg",
+    "vdxf_namespace": "vrsc::zdos.hyperion.proof",
+    "rpc_url": "http://127.0.0.1:27486",
+    "signmessage_call": {
+      "jsonrpc": "1.0",
+      "method": "signmessage",
+      "params": [
+        "RALDuFr6u8QzjUvrv1UzNPSXTVTKThaoTg",
+        "vrsc::zdos.hyperion.proof|H:35|Z:9b6e21a7a3a40b8e160451763e93d93790250bf1e650926f71c500b81f618306|B:d7b4bcb1d9abb088afac93e714d72fc1704d6e671d760ae5b349220a27d664b6|uEQ:13350"
+      ]
+    }
+  },
+  "solana_settlement": {
+    "treasury_anchor": "xzSOL",
+    "memo_payload": "ZDOS-BATCH|H:35|V:RALDuFr6u8QzjUvrv1UzNPSXTVTKThaoTg|Z:9b6e21a7a3a40b8e|B:d7b4bcb1d9abb088|uEQ:13350",
+    "memo_bytes": 100,
+    "memo_max_bytes": 500
+  },
+  "exported_at": 1797115408
+}
