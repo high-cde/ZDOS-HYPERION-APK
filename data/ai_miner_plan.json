@@ -1,0 +1,75 @@
+{
+  "timestamp": 1797119823,
+  "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+  "telemetry": {
+    "temperature_c": null,
+    "load_ratio_per_core": 0.0,
+    "thermal_throttle": false,
+    "load_throttle": false
+  },
+  "selected_lane": {
+    "lane_id": "zdos-core",
+    "mode": "zdos_lane",
+    "algorithm": "zDOM-PoW/Bridge",
+    "endpoint": "https://x-zdos.it/",
+    "bin_available": false,
+    "score": 149.5,
+    "reason": "native_zdos_priority"
+  },
+  "ranking": [
+    {
+      "lane_id": "zdos-core",
+      "mode": "zdos_lane",
+      "algorithm": "zDOM-PoW/Bridge",
+      "endpoint": "https://x-zdos.it/",
+      "bin_available": false,
+      "score": 149.5,
+      "reason": "native_zdos_priority"
+    },
+    {
+      "lane_id": "rpc-guard",
+      "mode": "rpc_node",
+      "algorithm": "Node-Telemetry",
+      "endpoint": "https://x-zdos.it/",
+      "bin_available": false,
+      "score": 85.0,
+      "reason": "ready"
+    },
+    {
+      "lane_id": "vrsc-cpu",
+      "mode": "cpu_pow",
+      "algorithm": "VerusHash-2.2",
+      "endpoint": "127.0.0.1:27486",
+      "bin_available": false,
+      "score": 38.5,
+      "reason": "missing_binary (ccminer)"
+    },
+    {
+      "lane_id": "xmr-cpu",
+      "mode": "cpu_pow",
+      "algorithm": "RandomX",
+      "endpoint": "gulf.moneroocean.stream:10128",
+      "bin_available": false,
+      "score": 35.0,
+      "reason": "missing_binary (xmrig)"
+    },
+    {
+      "lane_id": "eq-pool",
+      "mode": "stratum_pool",
+      "algorithm": "Equihash",
+      "endpoint": "https://swap.x-zdos.it/",
+      "bin_available": false,
+      "score": 33.25,
+      "reason": "missing_binary (lolMiner)"
+    },
+    {
+      "lane_id": "gpu-comp",
+      "mode": "gpu_compute",
+      "algorithm": "OpenCL/Compute",
+      "endpoint": "https://swap.x-zdos.it/",
+      "bin_available": false,
+      "score": 31.5,
+      "reason": "missing_binary (hashcat)"
+    }
+  ]
+}

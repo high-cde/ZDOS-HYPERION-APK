@@ -1,29 +1,146 @@
-{
-  "schema": "zdos.assets.registry.v1",
-  "build_id": "NEXUS-V-AUTOBUILD-07",
-  "policy": {
-    "asic_enabled": false,
-    "custodial_bridge_required": false,
-    "internal_unit": "uEQ",
-    "post_web3_mode": "proof_and_state_ledger"
+[
+  {
+    "symbol": "ZAA380",
+    "name": "ZDOS Hyperion Asset #01",
+    "chain": "ZDOS/Solana",
+    "mining_mode": "zdos_lane"
   },
-  "solana_spl_token2022": {
-    "role": "dex_and_zbasket_settlement",
-    "treasury_anchor": "xzSOL",
-    "native_ecosystem": ["xzSOL", "L$D", "$DSN", "$OV"],
-    "liquidity_and_anchor": ["SOL", "USDC", "USDT", "PYUSD"],
-    "depin_and_infra": ["JUP", "RAY", "RENDER", "HNT", "IO"]
+  {
+    "symbol": "ZC5B3B",
+    "name": "ZDOS Hyperion Asset #02",
+    "chain": "VerusHash/PoW",
+    "mining_mode": "cpu_pow"
   },
-  "verus_pbaas_vdxf": {
-    "role": "verusid_signing_and_vdxf_attestation",
-    "rpc_endpoint": "http://127.0.0.1:27486",
-    "vdxf_namespace": "vrsc::zdos.hyperion.proof",
-    "assets": ["VRSC", "vETH", "DAI.vETH", "MKR.vETH", "BRIDGE.vETH"]
+  {
+    "symbol": "ZE3D4C",
+    "name": "ZDOS Hyperion Asset #03",
+    "chain": "Stratum/Pool",
+    "mining_mode": "stratum_pool"
   },
-  "pow_lanes_bridge": {
-    "role": "zdom_hybrid_and_ueq_accounting",
-    "active_lanes": ["CPU", "GPU"],
-    "cpu_assets": ["VRSC", "XMR", "DGB"],
-    "gpu_assets": ["ERG", "RVN"]
+  {
+    "symbol": "ZC6F21",
+    "name": "ZDOS Hyperion Asset #04",
+    "chain": "Compute/Lane",
+    "mining_mode": "gpu_compute"
+  },
+  {
+    "symbol": "Z152DB",
+    "name": "ZDOS Hyperion Asset #05",
+    "chain": "ZDOS/Node",
+    "mining_mode": "rpc_node"
+  },
+  {
+    "symbol": "ZE475A",
+    "name": "ZDOS Hyperion Asset #06",
+    "chain": "ZDOS/Solana",
+    "mining_mode": "zdos_lane"
+  },
+  {
+    "symbol": "Z4BA87",
+    "name": "ZDOS Hyperion Asset #07",
+    "chain": "VerusHash/PoW",
+    "mining_mode": "cpu_pow"
+  },
+  {
+    "symbol": "Z35CDD",
+    "name": "ZDOS Hyperion Asset #08",
+    "chain": "Stratum/Pool",
+    "mining_mode": "stratum_pool"
+  },
+  {
+    "symbol": "Z226CE",
+    "name": "ZDOS Hyperion Asset #09",
+    "chain": "Compute/Lane",
+    "mining_mode": "gpu_compute"
+  },
+  {
+    "symbol": "Z0C6A9",
+    "name": "ZDOS Hyperion Asset #10",
+    "chain": "ZDOS/Node",
+    "mining_mode": "rpc_node"
+  },
+  {
+    "symbol": "Z4932E",
+    "name": "ZDOS Hyperion Asset #11",
+    "chain": "ZDOS/Solana",
+    "mining_mode": "zdos_lane"
+  },
+  {
+    "symbol": "ZD4A9E",
+    "name": "ZDOS Hyperion Asset #12",
+    "chain": "VerusHash/PoW",
+    "mining_mode": "cpu_pow"
+  },
+  {
+    "symbol": "ZDCAB8",
+    "name": "ZDOS Hyperion Asset #13",
+    "chain": "Stratum/Pool",
+    "mining_mode": "stratum_pool"
+  },
+  {
+    "symbol": "Z30FDF",
+    "name": "ZDOS Hyperion Asset #14",
+    "chain": "Compute/Lane",
+    "mining_mode": "gpu_compute"
+  },
+  {
+    "symbol": "Z87CEB",
+    "name": "ZDOS Hyperion Asset #15",
+    "chain": "ZDOS/Node",
+    "mining_mode": "rpc_node"
+  },
+  {
+    "symbol": "ZB9002",
+    "name": "ZDOS Hyperion Asset #16",
+    "chain": "ZDOS/Solana",
+    "mining_mode": "zdos_lane"
+  },
+  {
+    "symbol": "Z25A3D",
+    "name": "ZDOS Hyperion Asset #17",
+    "chain": "VerusHash/PoW",
+    "mining_mode": "cpu_pow"
+  },
+  {
+    "symbol": "Z4C188",
+    "name": "ZDOS Hyperion Asset #18",
+    "chain": "Stratum/Pool",
+    "mining_mode": "stratum_pool"
+  },
+  {
+    "symbol": "ZE7895",
+    "name": "ZDOS Hyperion Asset #19",
+    "chain": "Compute/Lane",
+    "mining_mode": "gpu_compute"
+  },
+  {
+    "symbol": "Z07696",
+    "name": "ZDOS Hyperion Asset #20",
+    "chain": "ZDOS/Node",
+    "mining_mode": "rpc_node"
+  },
+  {
+    "symbol": "Z13709",
+    "name": "ZDOS Hyperion Asset #21",
+    "chain": "ZDOS/Solana",
+    "mining_mode": "zdos_lane"
+  },
+  {
+    "symbol": "ZBD135",
+    "name": "ZDOS Hyperion Asset #22",
+    "chain": "VerusHash/PoW",
+    "mining_mode": "cpu_pow"
+  },
+  {
+    "symbol": "ZB45C1",
+    "name": "ZDOS Hyperion Asset #23",
+    "chain": "Stratum/Pool",
+    "mining_mode": "stratum_pool"
+  },
+  {
+    "symbol": "Z99A10",
+    "name": "ZDOS Hyperion Asset #24",
+    "chain": "Compute/Lane",
+    "mining_mode": "gpu_compute"
   }
-}
+]
