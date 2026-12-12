@@ -20,10 +20,13 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          api-level: 34
+          build-tools: 34.0.0
 
       - name: Assemble Android project and build signed APK
         run: |
-          set -e
+          set -euo pipefail
           BUILD_DIR="$PWD/.android_apk_build"
           rm -rf "$BUILD_DIR"
           mkdir -p "$BUILD_DIR/res/values" \
@@ -35,8 +38,8 @@ jobs:
 
           if [ -f "$PWD/index.html" ]; then
             cp -f "$PWD/index.html" "$BUILD_DIR/assets/index.html"
-          elif [ -f "/data/data/com.termux/files/home/ZDOS-KIRA-local/site/index.html" ]; then
-            cp -f "/data/data/com.termux/files/home/ZDOS-KIRA-local/site/index.html" "$BUILD_DIR/assets/index.html"
+          elif [ -f "$PWD/ui/bridge_deck.html" ]; then
+            cp -f "$PWD/ui/bridge_deck.html" "$BUILD_DIR/assets/index.html"
           else
             cat << 'HTML' > "$BUILD_DIR/assets/index.html"
 <!DOCTYPE html>
@@ -51,8 +54,10 @@ jobs:
   </style>
 </head>
 <body>
-  <h1>ZDOS-HYPERION</h1>
-  <p><a href="https://swap.x-zdos.it/">Apri Swap DEX</a> • <a href="https://x-zdos.it/">Apri x-zdos.it</a></p>
+  <h1>ZDOS-HYPERION • CONSOLE FARM</h1>
+  <p><a href="https://swap.x-zdos.it/">Apri Swap DEX (https://swap.x-zdos.it/)</a></p>
+  <p><a href="https://x-zdos.it/">Apri Portale x-zdos.it (https://x-zdos.it/)</a></p>
+  <p><a href="https://x-zdos.it/znode/farm/">Apri Console Farm Web</a></p>
 </body>
 </html>
 HTML
@@ -121,6 +126,11 @@ public class MainActivity extends Activity {
     }
 
     @JavascriptInterface
+    public String getRootSiteUrl() {
+      return "https://x-zdos.it/";
+    }
+
+    @JavascriptInterface
     public void openExternalUrl(String url) {
       if (url != null && (url.startsWith("https://") || url.startsWith("http://"))) {
         Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
@@ -173,6 +183,11 @@ JAVA
           PLATFORM_JAR=$(find "$ANDROID_HOME/platforms" -name "android.jar" | sort -V | tail -n 1)
           BUILD_TOOLS_DIR=$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 | sort -V | tail -n 1)
 
+          echo "PLATFORM_JAR=$PLATFORM_JAR"
+          echo "BUILD_TOOLS_DIR=$BUILD_TOOLS_DIR"
+          test -n "$PLATFORM_JAR" && test -f "$PLATFORM_JAR"
+          test -n "$BUILD_TOOLS_DIR" && test -d "$BUILD_TOOLS_DIR"
+
           "$BUILD_TOOLS_DIR/aapt2" compile --dir "$BUILD_DIR/res" -o "$BUILD_DIR/res.zip"
           "$BUILD_TOOLS_DIR/aapt2" link -o "$BUILD_DIR/unsigned.apk" \
             -I "$PLATFORM_JAR" \
@@ -180,8 +195,11 @@ JAVA
             -R "$BUILD_DIR/res.zip" \
             --java "$BUILD_DIR/gen"
 
-          javac -classpath "$PLATFORM_JAR" -d "$BUILD_DIR/obj" $(find "$BUILD_DIR/src" "$BUILD_DIR/gen" -name "*.java")
-          "$BUILD_TOOLS_DIR/d8" --classpath "$PLATFORM_JAR" --output "$BUILD_DIR/dex" $(find "$BUILD_DIR/obj" -name "*.class")
+          mapfile -t JAVA_FILES < <(find "$BUILD_DIR/src" "$BUILD_DIR/gen" -name "*.java")
+          javac -classpath "$PLATFORM_JAR" -d "$BUILD_DIR/obj" "${JAVA_FILES[@]}"
+
+          mapfile -t CLASS_FILES < <(find "$BUILD_DIR/obj" -name "*.class")
+          "$BUILD_TOOLS_DIR/d8" --classpath "$PLATFORM_JAR" --output "$BUILD_DIR/dex" "${CLASS_FILES[@]}"
 
           zip -j "$BUILD_DIR/unsigned.apk" "$BUILD_DIR/dex/classes.dex"
           (cd "$BUILD_DIR" && zip -r "$BUILD_DIR/unsigned.apk" assets)
