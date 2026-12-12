@@ -237,5 +237,15 @@ def main() -> None:
         print(render_index_ui(probe_swap=False, probe_rpc=True))
 
 
+# === ZDOS_AI_MINER_BRIDGE ===
+import sys as _sys
+import subprocess as _subprocess
+from pathlib import Path as _Path
+
+if len(_sys.argv) >= 2 and _sys.argv[1] == "miner":
+    _miner_script = _Path(__file__).resolve().parent / "zdos_ai_miner.py"
+    _proc = _subprocess.run([_sys.executable, str(_miner_script)] + _sys.argv[2:])
+    raise SystemExit(_proc.returncode)
+
 if __name__ == "__main__":
     main()
