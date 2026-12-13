@@ -163,7 +163,7 @@ test -n "$PLATFORM_JAR" && test -f "$PLATFORM_JAR"
 test -n "$BUILD_TOOLS_DIR" && test -d "$BUILD_TOOLS_DIR"
 
 "$BUILD_TOOLS_DIR/aapt2" compile --dir "$BUILD_DIR/res" -o "$BUILD_DIR/res.zip"
-"$BUILD_TOOLS_DIR/aapt2" link -o "$BUILD_DIR/unsigned.apk" \ --auto-add-overlay
+"$BUILD_TOOLS_DIR/aapt2" link --auto-add-overlay -o "$BUILD_DIR/unsigned.apk" \
   -I "$PLATFORM_JAR" \
   --manifest "$BUILD_DIR/AndroidManifest.xml" \
   -R "$BUILD_DIR/res.zip" \
