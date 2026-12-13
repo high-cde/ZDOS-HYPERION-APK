@@ -154,8 +154,8 @@ public class MainActivity extends Activity {
 }
 JAVA
 
-PLATFORM_JAR=$(find "$ANDROID_HOME/platforms" -name "android.jar" | sort -V | tail -n 1)
-BUILD_TOOLS_DIR=$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 | sort -V | tail -n 1)
+PLATFORM_JAR="$ANDROID_HOME/platforms/android-34/android.jar"
+BUILD_TOOLS_DIR="$ANDROID_HOME/build-tools/34.0.0"
 
 echo "PLATFORM_JAR=$PLATFORM_JAR"
 echo "BUILD_TOOLS_DIR=$BUILD_TOOLS_DIR"
@@ -163,7 +163,7 @@ test -n "$PLATFORM_JAR" && test -f "$PLATFORM_JAR"
 test -n "$BUILD_TOOLS_DIR" && test -d "$BUILD_TOOLS_DIR"
 
 "$BUILD_TOOLS_DIR/aapt2" compile --dir "$BUILD_DIR/res" -o "$BUILD_DIR/res.zip"
-"$BUILD_TOOLS_DIR/aapt2" link --auto-add-overlay -o "$BUILD_DIR/unsigned.apk" \
+"$BUILD_TOOLS_DIR/aapt2" link --auto-add-overlay --min-sdk-version 24 --target-sdk-version 34 -o "$BUILD_DIR/unsigned.apk" \
   -I "$PLATFORM_JAR" \
   --manifest "$BUILD_DIR/AndroidManifest.xml" \
   -R "$BUILD_DIR/res.zip" \
