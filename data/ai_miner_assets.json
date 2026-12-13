@@ -1,0 +1,270 @@
+{
+  "zdom_sha256": "60502c15c370ab38548b4e81a1674cd8752bebb4ae7532340f292426b1f1d26c",
+  "total_assets": 24,
+  "assets": [
+    {
+      "slot": 1,
+      "symbol": "ZAA380",
+      "name": "ZDOS Hyperion Asset #01",
+      "chain": "ZDOS/Solana",
+      "mining_mode": "zdos_lane",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "e43bb3d0c6568d9c",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 2,
+      "symbol": "ZC5B3B",
+      "name": "ZDOS Hyperion Asset #02",
+      "chain": "VerusHash/PoW",
+      "mining_mode": "cpu_pow",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "ff9125db63c4b5bc",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 3,
+      "symbol": "ZE3D4C",
+      "name": "ZDOS Hyperion Asset #03",
+      "chain": "Stratum/Pool",
+      "mining_mode": "stratum_pool",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "4be2ee3b897bb32f",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 4,
+      "symbol": "ZC6F21",
+      "name": "ZDOS Hyperion Asset #04",
+      "chain": "Compute/Lane",
+      "mining_mode": "gpu_compute",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "5fe7e0486f9b223d",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 5,
+      "symbol": "Z152DB",
+      "name": "ZDOS Hyperion Asset #05",
+      "chain": "ZDOS/Node",
+      "mining_mode": "rpc_node",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "713b7262c652c0b0",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 6,
+      "symbol": "ZE475A",
+      "name": "ZDOS Hyperion Asset #06",
+      "chain": "ZDOS/Solana",
+      "mining_mode": "zdos_lane",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "5359b0ab7aaf0e50",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 7,
+      "symbol": "Z4BA87",
+      "name": "ZDOS Hyperion Asset #07",
+      "chain": "VerusHash/PoW",
+      "mining_mode": "cpu_pow",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "d7c8343759787bfb",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 8,
+      "symbol": "Z35CDD",
+      "name": "ZDOS Hyperion Asset #08",
+      "chain": "Stratum/Pool",
+      "mining_mode": "stratum_pool",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "c18f5e44c84c10c4",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 9,
+      "symbol": "Z226CE",
+      "name": "ZDOS Hyperion Asset #09",
+      "chain": "Compute/Lane",
+      "mining_mode": "gpu_compute",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "f6716e913c811878",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 10,
+      "symbol": "Z0C6A9",
+      "name": "ZDOS Hyperion Asset #10",
+      "chain": "ZDOS/Node",
+      "mining_mode": "rpc_node",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "f76da38f61e301a4",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 11,
+      "symbol": "Z4932E",
+      "name": "ZDOS Hyperion Asset #11",
+      "chain": "ZDOS/Solana",
+      "mining_mode": "zdos_lane",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "159acd86f6b97df6",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 12,
+      "symbol": "ZD4A9E",
+      "name": "ZDOS Hyperion Asset #12",
+      "chain": "VerusHash/PoW",
+      "mining_mode": "cpu_pow",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "b3753de762043355",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 13,
+      "symbol": "ZDCAB8",
+      "name": "ZDOS Hyperion Asset #13",
+      "chain": "Stratum/Pool",
+      "mining_mode": "stratum_pool",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "065646a846cc4cb1",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 14,
+      "symbol": "Z30FDF",
+      "name": "ZDOS Hyperion Asset #14",
+      "chain": "Compute/Lane",
+      "mining_mode": "gpu_compute",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "11316e2d3eca02a1",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 15,
+      "symbol": "Z87CEB",
+      "name": "ZDOS Hyperion Asset #15",
+      "chain": "ZDOS/Node",
+      "mining_mode": "rpc_node",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "204e21c1d8c909cb",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 16,
+      "symbol": "ZB9002",
+      "name": "ZDOS Hyperion Asset #16",
+      "chain": "ZDOS/Solana",
+      "mining_mode": "zdos_lane",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "8faac63b09282cd4",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 17,
+      "symbol": "Z25A3D",
+      "name": "ZDOS Hyperion Asset #17",
+      "chain": "VerusHash/PoW",
+      "mining_mode": "cpu_pow",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "f549ff0380c96c82",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 18,
+      "symbol": "Z4C188",
+      "name": "ZDOS Hyperion Asset #18",
+      "chain": "Stratum/Pool",
+      "mining_mode": "stratum_pool",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "2a88e5266edb8583",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 19,
+      "symbol": "ZE7895",
+      "name": "ZDOS Hyperion Asset #19",
+      "chain": "Compute/Lane",
+      "mining_mode": "gpu_compute",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "c809b81d36234522",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 20,
+      "symbol": "Z07696",
+      "name": "ZDOS Hyperion Asset #20",
+      "chain": "ZDOS/Node",
+      "mining_mode": "rpc_node",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "778550fc6eedd7f5",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 21,
+      "symbol": "Z13709",
+      "name": "ZDOS Hyperion Asset #21",
+      "chain": "ZDOS/Solana",
+      "mining_mode": "zdos_lane",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "4b8e50d2958f701b",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 22,
+      "symbol": "ZBD135",
+      "name": "ZDOS Hyperion Asset #22",
+      "chain": "VerusHash/PoW",
+      "mining_mode": "cpu_pow",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "db3acb6ebea5b537",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 23,
+      "symbol": "ZB45C1",
+      "name": "ZDOS Hyperion Asset #23",
+      "chain": "Stratum/Pool",
+      "mining_mode": "stratum_pool",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "fb9a913992cea545",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    },
+    {
+      "slot": 24,
+      "symbol": "Z99A10",
+      "name": "ZDOS Hyperion Asset #24",
+      "chain": "Compute/Lane",
+      "mining_mode": "gpu_compute",
+      "wallet": "zdos.sovereign.wallet.v1",
+      "slot_digest": "5346f172088da616",
+      "portal": "https://x-zdos.it/",
+      "swap": "https://swap.x-zdos.it/"
+    }
+  ]
+}
